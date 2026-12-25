@@ -6,7 +6,6 @@ var superman = new SuperHeroe();
  superman.IdentidadSecreta = "Clark Kent";
  superman.Ciudad = "Metropolis";
  superman.PuedeVolar = true;
-
  superman.SuperPoderes = new[]{"Vision Rayos X","Volar", "Super Fuerza", "Ojos Rayos lazer"};
 
 var spiderman = new SuperHeroe();
@@ -16,6 +15,7 @@ var spiderman = new SuperHeroe();
  spiderman.IdentidadSecreta = "Peter Parker";
  spiderman.Ciudad = "Nueva York";
  spiderman.PuedeVolar = false;
+ spiderman.SuperPoderes = new[]{"Super Fuerza","Telaranias", "Sentido aracnido"};
 
 
 class SuperHeroe{
